@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Explore men's FIFA World Cup history, tournament statistics, and football relationships with MongoDB and Neo4j.">
+  <title>World Cup Atlas · Historical Explorer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="brand-mark">W<span>↗</span></span><span>WORLD CUP<br><b>ATLAS</b></span></a>
+    <div class="nav-caption">THE BEAUTIFUL GAME, CONNECTED</div>
+    <nav aria-label="Main navigation">
+      <a href="#overview" data-view="overview"><span>◫</span> Overview</a>
+      <a href="#tournaments" data-view="tournaments"><span>♜</span> Tournaments</a>
+      <a href="#matches" data-view="matches"><span>▤</span> Matches</a>
+      <a href="#countries" data-view="countries"><span>◎</span> Countries</a>
+      <a href="#players" data-view="players"><span>♙</span> Players</a>
+      <a href="#stadiums" data-view="stadiums"><span>⌖</span> Stadiums</a>
+      <div class="nav-rule"></div>
+      <a href="#relationships" data-view="relationships"><span>⌘</span> Relationship explorer</a>
+    </nav>
+    <div class="sidebar-bottom"><div class="mini-pitch" aria-hidden="true"><i></i></div><p>Every match has a story.<br>Follow the connections.</p><button id="source-button">Dataset & coverage ↗</button><div id="db-status" class="status">Connecting…</div></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div>HISTORICAL EXPLORER <span>/</span> <b id="breadcrumb">Overview</b></div><span class="edition">MEN’S WORLD CUP <span>1930 — 2022</span></span></header>
+    <main id="main" tabindex="-1"><div class="loading">Loading World Cup history…</div></main>
+    <footer>WORLD CUP ATLAS <span>Data: Joshua C. Fjelstul · CC BY-SA 4.0 · Independent historical project</span></footer>
+  </div>
+  <dialog id="detail"><button class="close" aria-label="Close details">×</button><div id="detail-content"></div></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
